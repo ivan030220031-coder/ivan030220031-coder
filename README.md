@@ -1,16 +1,14 @@
 ## Hi there 👋
+# Hi there, I'm Ivan! 👋
 
-<!--
-**ivan030220031-coder/ivan030220031-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🐍 13 y.o. **Python Developer** from Israel.
+- 🚀 Building cool scripts, automation tools, and learning every day.
+- 🌱 Currently diving deeper into advanced Python and GitHub workflows.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Language:** Python
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 My GitHub Stats
+![Ivan's GitHub stats](https://vercel.app)
